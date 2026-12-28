@@ -1,0 +1,48 @@
+# Dar Almas Jewellery — Netlify Deployment Configuration
+# Publishes the frontend from /public AND runs /api/* + /sitemap.xml through
+# the Deno-powered Netlify Edge Function (netlify/edge-functions/api.ts).
+# Configure environment variables (WHATSAPP_NUMBER, GOOGLE_SHEETS_*, etc.)
+# in Netlify Site Settings -> Environment Variables.
+
+[build]
+  publish = "public"
+
+[[edge_functions]]
+  path = "/api/*"
+  function = "api"
+
+[[edge_functions]]
+  path = "/sitemap.xml"
+  function = "api"
+
+[[edge_functions]]
+  path = "/robots.txt"
+  function = "api"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+
+[[headers]]
+  for = "/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"

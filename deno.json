@@ -1,0 +1,15 @@
+{
+  "name": "dar-almas-jewellery",
+  "version": "1.0.0",
+  "exports": "./server.ts",
+  "tasks": {
+    "start": "deno run --allow-net --allow-read --allow-write --allow-env server.ts",
+    "dev": "deno run --watch --allow-net --allow-read --allow-write --allow-env server.ts",
+    "test": "deno test --allow-net --allow-read --allow-write --allow-env tests/server_test.ts",
+    "check": "deno check server.ts lib/*.ts tests/*.ts"
+  },
+  "compilerOptions": {
+    "strict": true,
+    "lib": ["deno.ns", "dom", "esnext"]
+  }
+}

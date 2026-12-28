@@ -1,0 +1,2 @@
+# Netlify SPA fallback so all clean URLs serve index.html without 404s
+/*    /index.html   200

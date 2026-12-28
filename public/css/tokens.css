@@ -1,0 +1,82 @@
+/* ==========================================================================
+   Dar Almas Jewellery — Design Tokens
+   Restrained Antwerp / Geneva editorial diamond-house palette.
+   Gold is used strictly as a quiet accent — never shiny gradients.
+   ========================================================================== */
+
+:root {
+  /* Surfaces */
+  --bg-ivory: #fdfcf8;
+  --bg-paper: #f7f4ed;
+  --bg-linen: #f0ece2;
+  --bg-white: #ffffff;
+  --bg-obsidian: #151513;
+  --bg-obsidian-soft: #1d1c19;
+
+  /* Ink */
+  --ink-primary: #171717;
+  --ink-secondary: #4a4740;
+  --ink-muted: #6e6a62;
+  --ink-on-dark: #f4f1ea;
+  --ink-on-dark-muted: #b8b2a6;
+
+  /* Restrained Champagne / Antique Gold Accents */
+  --gold-accent: #9e8132;     /* Higher contrast for text/links on light bg (AA friendly) */
+  --gold-line: #b99a45;       /* Hairlines, active indicators, subtle accents */
+  --gold-muted: #c9ae68;      /* Accent on dark charcoal surfaces */
+  --gold-tint: rgba(185, 154, 69, 0.09);
+
+  /* Borders & Rules */
+  --rule-light: #e7e2d7;
+  --rule-strong: #d4cdbe;
+  --rule-dark: rgba(244, 241, 234, 0.14);
+
+  /* Semantic Status (always paired with icon + text, never colour alone) */
+  --status-error: #962f28;
+  --status-error-bg: #fbf3f2;
+  --status-error-border: #e3bdb9;
+  --status-ok: #26593e;
+  --status-ok-bg: #f1f7f3;
+  --status-ok-border: #b8d6c4;
+
+  /* Typography */
+  --font-serif-en: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans-en: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif-ar: "Amiri", "Traditional Arabic", Georgia, serif;
+  --font-sans-ar: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif;
+
+  --font-display: var(--font-serif-en);
+  --font-body: var(--font-sans-en);
+
+  /* Fluid Editorial Type Scale */
+  --text-xs: 0.75rem;      /* 12px */
+  --text-sm: 0.875rem;     /* 14px */
+  --text-base: 0.96875rem; /* 15.5px */
+  --text-md: 1.0625rem;    /* 17px */
+  --text-lg: clamp(1.2rem, 1.5vw, 1.45rem);
+  --text-xl: clamp(1.7rem, 2.6vw, 2.35rem);
+  --text-2xl: clamp(2.15rem, 3.8vw, 3.35rem);
+  --text-hero: clamp(2.65rem, 5.2vw, 4.65rem);
+
+  /* Layout & Spacing */
+  --container-max: 1320px;
+  --container-narrow: 920px;
+  --gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --section-py: clamp(4.25rem, 7.5vw, 7.5rem);
+  --section-py-sm: clamp(2.75rem, 5vw, 4.75rem);
+  --header-height: 76px;
+
+  /* Architectural Shape (sharp, minimal radius — no puffy rounded cards) */
+  --radius-none: 0px;
+  --radius-xs: 2px;
+
+  /* Motion */
+  --ease-calm: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 180ms;
+  --dur-base: 320ms;
+}
+
+html[dir="rtl"] {
+  --font-display: var(--font-serif-ar);
+  --font-body: var(--font-sans-ar);
+}
